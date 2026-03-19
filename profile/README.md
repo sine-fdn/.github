@@ -7,7 +7,7 @@ Our current focus is enabling the flow of trusted data across organizations.
 
 In our research, we combine **privacy-preserving computation** with **governance frameworks for digital commons** to transform collective action problems into collective action.
 
-## Our Open-Source Privacy-Enhancing Technology Works
+## Our Open-Source Works
 
 We develop open-source tools for [Secure Multi-Party Computation (MPC)](https://en.wikipedia.org/wiki/Secure_multi-party_computation) — a class of cryptographic protocols that allow multiple parties to jointly compute a function over their inputs, without any party revealing its data to the others. Our stack is written in Rust and designed for real-world deployment:
 
