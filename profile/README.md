@@ -35,4 +35,4 @@ Privacy-preserving computation has applications well beyond supply chains. In th
 In the [ÖPGV project](https://öpgv.de/), we are helping German municipalities collaborate on data management — building a public platform that enables cities and GovTech companies to share data inventories, identify use cases, and accelerate digitalization without duplicating effort.
 
 
-*SINE Foundation e.V. · Berlin · Last updated March 2026*
+*SINE Foundation e.V. · Berlin · Last updated March 2026*  · [Impressum](https://sine.foundation)
