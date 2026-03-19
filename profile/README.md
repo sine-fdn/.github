@@ -9,6 +9,8 @@ In our research, we combine **privacy-preserving computation** with **governance
 
 ## Our Open-Source Works
 
+### Privacy-Preserving Technology
+
 We develop open-source tools for [Secure Multi-Party Computation (MPC)](https://en.wikipedia.org/wiki/Secure_multi-party_computation) — a class of cryptographic protocols that allow multiple parties to jointly compute a function over their inputs, without any party revealing its data to the others. Our stack is written in Rust and designed for real-world deployment:
 
 | Project | Description | |
@@ -16,7 +18,7 @@ We develop open-source tools for [Secure Multi-Party Computation (MPC)](https://
 | **[Polytune](https://github.com/sine-fdn/polytune)** | Maliciously-secure MPC engine using authenticated garbling. Full threshold security — data stays private even if all but one participant collude. | ![GitHub stars](https://img.shields.io/github/stars/sine-fdn/polytune) |
 | **[Garble](https://github.com/sine-fdn/garble-lang)** | A Turing-incomplete programming language that compiles high-level MPC programs into optimized Boolean circuits. Write expressive computations in a Rust-inspired language; Garble handles the cryptography. | ![GitHub stars](https://img.shields.io/github/stars/sine-fdn/garble-lang) |
 
-## Sustainability & Supply Chain Standards
+### Sustainability & Supply Chain Standards
 
 Supply chains account for over 80% of most products' carbon footprints. Reducing emissions requires data sharing across organizational boundaries — but competitive concerns make this hard. We build the protocols and tooling that make it possible:
 
@@ -26,7 +28,7 @@ Supply chains account for over 80% of most products' carbon footprints. Reducing
 | **[iLEAP](https://github.com/ileap-initiative)** | An [open protocol](https://github.com/ileap-initiative/specs) for logistics emissions data exchange that SINE co-sponsors together with the [Smart Freight Centre](https://www.smartfreightcentre.org/). We run the [certification program](https://github.com/ileap-initiative/certifications). | 15+ implementing companies |
 
 
-## Public Sector
+### Public Sector
 
 Privacy-preserving computation has applications well beyond supply chains. In the [ATLAS project](https://www.polyteia.com/resources/atlas-project), funded by the German Federal Ministry of Research, Technology and Space (BMFTR), we explored [how MPC can enable cross-agency data analysis](https://sine.foundation/library/mpc-vaccination-check) while respecting strict privacy regulations — including use cases in preventative healthcare, early childhood support, educational assessment, and disaster protection planning.
 
